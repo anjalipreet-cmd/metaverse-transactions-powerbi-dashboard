@@ -1,28 +1,20 @@
-# 📊 [Project Name] — Power BI Dashboard
+# 🌐 Metaverse Transactions & Fraud Monitoring — Power BI Dashboard
 
 ## 📌 Project Overview
-This project is an end-to-end Business Intelligence and Data Analytics solution built in **Microsoft Power BI**. It transforms raw data into an interactive, multi-page dashboard designed to uncover key performance trends, track operational metrics, and support data-driven decision-making.
+This end-to-end **Power BI** project analyzes Metaverse transaction activity, anomaly and risk patterns, and user engagement behavior across three dedicated report pages[cite: 10, 11, 12].
 
 ---
 
-## 🎯 Objectives & Key Questions Answered
-- **Performance Tracking:** How are core KPIs trending over time (MoM, YoY)?
-- **Segmentation Analysis:** Which categories, regions, or customer segments contribute most to overall performance?
-- **Risk & Anomaly Detection:** Where are the primary bottlenecks, drop-offs, or outliers in the dataset?
-
----
-
-## 🛠️ Tools & Techniques Used
-- **Power BI Desktop:** Interactive report design, cross-filtering, bookmarks, and drill-through navigation.
-- **Power Query (M):** Data cleaning, null handling, type formatting, and schema structuring.
-- **Data Modeling:** Star-schema relationship modeling with a dedicated Calendar/Date table.
-- **DAX (Data Analysis Expressions):** Custom calculated columns and dynamic measures (e.g., Time Intelligence, KPIs, ratios, and conditional formatting flags).
+## 📊 Key KPIs & Pages Covered
+- **Executive & Transaction Overview:** Tracks **~40M Total Volume**, **~79K Total Transactions**, **~1K Active Users**, and an **8% Anomaly Rate**, alongside monthly volume trends, volume by transaction type (`purchase`, `sale`, `transfer`, `scam`, `phishing`), and transactions by time of day (`Night`, `Morning`, `Afternoon`, `Evening`)[cite: 10].
+- **Fraud & Anomaly Monitoring:** Highlights an **Avg Risk Score of 45**, **~6K Total Flagged Anomalies**, and an **8% Anomaly Rate**, breaking down risk levels (`high_risk`, `moderate_risk`, `low_risk`) across regions (`North America`, `Europe`, `Asia`, `South America`, `Africa`), age groups, and time of day[cite: 11].
+- **User Behavior & Demographics:** Examines **~1K Active Users**, an average session duration of **69.68**, transaction volume and counts across `age_group` segments (`veteran`, `new`, `established`), and session duration versus login frequency[cite: 12].
 
 ---
 
 ## 📂 Repository Structure
 ```text
-├── Dashboard.pbix          # Main Power BI report file
-├── dataset/                # Raw or cleaned source data files (CSV/XLSX)
-├── screenshots/            # High-resolution previews of each dashboard page
-└── README.md               # Project documentation
+├── Metaverse_Transactions_Dashboard.pbix   # Power BI report file
+├── metaverse_project.pdf                   # Exported report overview
+├── screenshots/                            # Dashboard page previews
+└── README.md                               # Project documentation
